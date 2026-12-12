@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="450" viewBox="0 0 400 450" role="img" aria-label="셔틀 러시 — 브라우저에서 하는 3D 배드민턴">
+<title>셔틀 러시 — 브라우저에서 하는 3D 배드민턴</title>
+<defs><clipPath id="r"><rect x="0.5" y="0.5" width="399" height="449" rx="12"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="399" height="449" rx="12" fill="#151b23" stroke="#3d444d"/>
+<g clip-path="url(#r)">
+<defs><pattern id="s" width="15" height="15" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="15" height="15" fill="#272425"/><rect width="1" height="15" fill="#3c2f28"/></pattern></defs>
+<rect x="0" y="0" width="400" height="184" fill="url(#s)"/>
+<text x="200.0" y="104.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#f0883e">셔틀 러시</text>
+<rect x="0" y="183.5" width="400" height="1" fill="#3d444d"/>
+</g>
+<rect x="20" y="209" width="8" height="8" rx="2" fill="#f0883e"/>
+<text x="34" y="217.5" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#7d8590">게임</text>
+<circle cx="329.0" cy="213.5" r="6" fill="#3fb950" fill-opacity="0.18"/>
+<circle cx="329.0" cy="213.5" r="3" fill="#3fb950"/>
+<text x="380" y="217.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#3fb950">운영 중</text>
+<text x="20" y="248" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">셔틀 러시</text>
+<text x="121.2" y="248" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;D2Coding&quot;, &quot;Noto Sans Mono CJK KR&quot;, monospace" font-size="11.5" fill="#7d8590">shuttle-rush</text>
+<text x="20" y="274" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f0f6fc">브라우저에서 하는 3D 배드민턴</text>
+<text x="20" y="296.0" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">동물 선수 8명 중 하나를 골라 키보드·게임패드·휴대폰</text>
+<text x="20" y="315.5" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">터치로 단식·복식과 토너먼트를 칩니다. PERFECT로 모은</text>
+<text x="20" y="335.0" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">게이지로 거대 셔틀·분신 셔틀 같은 선수별 특수 기술을</text>
+<text x="20" y="354.5" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">씁니다.</text>
+<rect x="20.0" y="372" width="66.8" height="20" rx="6" fill="#212830"/>
+<text x="27.0" y="386" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;D2Coding&quot;, &quot;Noto Sans Mono CJK KR&quot;, monospace" font-size="11" fill="#9198a1">three.js</text>
+<rect x="92.8" y="372" width="80.0" height="20" rx="6" fill="#212830"/>
+<text x="99.8" y="386" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;D2Coding&quot;, &quot;Noto Sans Mono CJK KR&quot;, monospace" font-size="11" fill="#9198a1">JavaScript</text>
+<rect x="178.8" y="372" width="60.2" height="20" rx="6" fill="#212830"/>
+<text x="185.8" y="386" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;D2Coding&quot;, &quot;Noto Sans Mono CJK KR&quot;, monospace" font-size="11" fill="#9198a1">esbuild</text>
+<rect x="245.0" y="372" width="132.8" height="20" rx="6" fill="#212830"/>
+<text x="252.0" y="386" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;D2Coding&quot;, &quot;Noto Sans Mono CJK KR&quot;, monospace" font-size="11" fill="#9198a1">Cloudflare Workers</text>
+<rect x="20" y="408" width="360" height="1" fill="#3d444d"/>
+<g transform="translate(20.0 422.0) scale(0.8125)"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3 7 9" fill="none" stroke="#4493f8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="39" y="433.5" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans KR&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#4493f8">shuttle-rush.sch0718.dev</text>
+<text x="380" y="433.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;D2Coding&quot;, &quot;Noto Sans Mono CJK KR&quot;, monospace" font-size="12" fill="#7d8590">2026.12.12</text>
+<g transform="translate(290.0 423.0) scale(0.7500)"><g fill="none" stroke="#7d8590" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></g></g>
+</svg>
