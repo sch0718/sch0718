@@ -14,17 +14,19 @@
 
 #### 프로젝트
 
-<sub>프로젝트 20개 · 운영 중인 사이트 8개 · 마지막 업데이트 2026.12.14</sub>
+<sub>프로젝트 22개 · 운영 중인 사이트 8개 · 마지막 업데이트 2026.12.14</sub>
 
 <p>
 <a href="https://gazua.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gazua-dark-4430952f.svg"><img src="cards/gazua-light-9e6cc021.svg" width="400" alt="가즈아 — 관심종목을 한 차트에서 비교하고 시험하는 주식 앱"></picture></a>
 <a href="https://landmark.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/landmark-dark-cffba734.svg"><img src="cards/landmark-light-d325a37f.svg" width="400" alt="랜드마크 — 평소에 모아 두고, 여행 때 꺼내 쓰는 장소 보관함"></picture></a>
 <a href="https://repass.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/repass-dark-b3fa8967.svg"><img src="cards/repass-light-e3741fee.svg" width="400" alt="리패스 — 기출문제로 회차를 섞은 모의고사"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/selah-dark-b0cd8784.svg"><img src="cards/selah-light-51b8e6bb.svg" width="400" alt="셀라 — 교회 예배 도우미"></picture>
 <a href="https://belorn.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/belorn-dark-b74391af.svg"><img src="cards/belorn-light-fc3186d1.svg" width="400" alt="벨로른 변경 전기 — 브라우저에서 하는 칸 전투 전술 RPG"></picture></a>
 <a href="https://shuttle-rush.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/shuttle-rush-dark-0c32bd34.svg"><img src="cards/shuttle-rush-light-31fdc49a.svg" width="400" alt="셔틀 러시 — 브라우저에서 하는 3D 배드민턴"></picture></a>
 <a href="https://haejigi.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/eastern-heroes-dark-743bf71c.svg"><img src="cards/eastern-heroes-light-02dc4673.svg" width="400" alt="해지기 — 해를 삼킨 밤 — 설화가 사실인 아시아에서 펼치는 턴제 전략 게임"></picture></a>
 <a href="https://haejigi-rivals.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/fight-game-dark-f6f65e2b.svg"><img src="cards/fight-game-light-bd983d70.svg" width="400" alt="해지기: 맞수 — 해지기 영웅 24명으로 겨루는 2D 대전 격투"></picture></a>
 <a href="https://redmoon.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/redmoon-dark-4c0d736b.svg"><img src="cards/redmoon-light-b884c237.svg" width="400" alt="붉은 달, 넋의 노래 — 동양 판타지 칸 전투 전술 RPG"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/water2-dark-db9d13a0.svg"><img src="cards/water2-light-229a12ad.svg" width="400" alt="항해 게임 재구현 — 1990년대 DOS 항해 게임의 역공학과 웹 재구현"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/fishbowl-dark-7bd3dbfd.svg"><img src="cards/fishbowl-light-ab608dee.svg" width="400" alt="금붕어 — 할 일·PR·위키를 한 어항에 모으는 맥 메뉴바 앱"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/image-studio-dark-e4a6069d.svg"><img src="cards/image-studio-light-79c0aa9d.svg" width="400" alt="ImageStudio — 한글 요청으로 그림을 그리게 하는 맥 앱"></picture>
 <a href="https://github.com/sch0718/claude-plugins"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/claude-plugins-dark-ebc2c0b5.svg"><img src="cards/claude-plugins-light-234e29c0.svg" width="400" alt="claude-plugins — 직접 만든 Claude Code 플러그인 마켓플레이스"></picture></a>
