@@ -6,7 +6,7 @@
 
 #### 이렇게 만듭니다
 
-- **AI와 함께, 여러 갈래로 동시에.** Claude Code 세션을 기능마다 나눠 띄우고, 통합 세션이 결과를 모아 병합과 배포를 맡습니다. 휴대폰에서도 진행 상황을 보고 다음 일을 맡깁니다. 최근 30일 동안 저장소 14곳에서 PR 464개를 이렇게 병합했습니다.
+- **AI와 함께, 여러 갈래로 동시에.** Claude Code 세션을 기능마다 나눠 띄우고, 통합 세션이 결과를 모아 병합과 배포를 맡습니다. 휴대폰에서도 진행 상황을 보고 다음 일을 맡깁니다. 최근 30일 동안 저장소 14곳에서 PR 467개를 이렇게 병합했습니다.
 - **설계 문서부터, 다른 AI의 검토를 거쳐.** 기능마다 설계와 구현 계획을 문서로 먼저 쓰고, Codex 같은 다른 모델이 짚은 문제를 반영한 뒤에 구현합니다. 기출문항 추출처럼 틀리면 안 되는 일은 두 모델이 따로 만든 결과를 대조합니다.
 - **한 번 만들어 같이 쓰기.** 여러 서비스에 필요한 로그인·기기 세션, 카카오 공유, UI 부품, 색 팔레트는 공용 패키지로 만들어 GitHub Packages에 발행하고, 서비스마다 버전을 골라 씁니다. 색 팔레트 10종은 한 번 만들어 앱 다섯 곳에 같은 날 넣었습니다.
 - **필요한 도구는 직접.** 리뷰 지적을 싼 모델 둘에게 고치게 하는 cascade-fix, 문서 색인 doclookup, 게임 50장을 혼자 끝까지 깨 보는 규칙 AI, 기출문항 검수 파이프라인처럼 개발하며 되풀이되는 일은 도구로 만듭니다. Claude Code 플러그인은 마켓플레이스 저장소 하나에 모아 공개합니다.
@@ -14,7 +14,7 @@
 
 #### 프로젝트
 
-<sub>프로젝트 18개 · 운영 중인 사이트 7개 · 마지막 업데이트 2026.12.14</sub>
+<sub>프로젝트 20개 · 운영 중인 사이트 8개 · 마지막 업데이트 2026.12.14</sub>
 
 <p>
 <a href="https://gazua.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gazua-dark-4430952f.svg"><img src="cards/gazua-light-9e6cc021.svg" width="400" alt="가즈아 — 관심종목을 한 차트에서 비교하고 시험하는 주식 앱"></picture></a>
@@ -24,7 +24,9 @@
 <a href="https://shuttle-rush.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/shuttle-rush-dark-0c32bd34.svg"><img src="cards/shuttle-rush-light-31fdc49a.svg" width="400" alt="셔틀 러시 — 브라우저에서 하는 3D 배드민턴"></picture></a>
 <a href="https://haejigi.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/eastern-heroes-dark-743bf71c.svg"><img src="cards/eastern-heroes-light-02dc4673.svg" width="400" alt="해지기 — 해를 삼킨 밤 — 설화가 사실인 아시아에서 펼치는 턴제 전략 게임"></picture></a>
 <a href="https://haejigi-rivals.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/fight-game-dark-f6f65e2b.svg"><img src="cards/fight-game-light-bd983d70.svg" width="400" alt="해지기: 맞수 — 해지기 영웅 24명으로 겨루는 2D 대전 격투"></picture></a>
+<a href="https://redmoon.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/redmoon-dark-4c0d736b.svg"><img src="cards/redmoon-light-b884c237.svg" width="400" alt="붉은 달, 넋의 노래 — 동양 판타지 칸 전투 전술 RPG"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/fishbowl-dark-7bd3dbfd.svg"><img src="cards/fishbowl-light-ab608dee.svg" width="400" alt="금붕어 — 할 일·PR·위키를 한 어항에 모으는 맥 메뉴바 앱"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/image-studio-dark-e4a6069d.svg"><img src="cards/image-studio-light-79c0aa9d.svg" width="400" alt="ImageStudio — 한글 요청으로 그림을 그리게 하는 맥 앱"></picture>
 <a href="https://github.com/sch0718/claude-plugins"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/claude-plugins-dark-ebc2c0b5.svg"><img src="cards/claude-plugins-light-234e29c0.svg" width="400" alt="claude-plugins — 직접 만든 Claude Code 플러그인 마켓플레이스"></picture></a>
 <a href="https://github.com/sch0718/claude-plugins/tree/HEAD/plugins/cascade-fix"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/cascade-fix-dark-a1eb96ad.svg"><img src="cards/cascade-fix-light-264480db.svg" width="400" alt="cascade-fix — 리뷰 지적을 싼 모델 둘이 고치고, 갈린 것만 Opus가 판가름"></picture></a>
 <a href="https://github.com/sch0718/claude-plugins/tree/HEAD/plugins/fanout"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/fanout-dark-7f27d9f8.svg"><img src="cards/fanout-light-6f2d96e5.svg" width="400" alt="fanout — 고칠 것들을 하위 세션에 나눠 맡기고 PR 병합·정리까지"></picture></a>
