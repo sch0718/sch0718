@@ -14,7 +14,7 @@
 
 #### 프로젝트
 
-<sub>프로젝트 22개 · 운영 중인 사이트 8개 · 마지막 업데이트 2026.12.15</sub>
+<sub>프로젝트 23개 · 운영 중인 사이트 8개 · 마지막 업데이트 2026.12.16</sub>
 
 <p>
 <a href="https://gazua.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gazua-dark-4430952f.svg"><img src="cards/gazua-light-9e6cc021.svg" width="400" alt="가즈아 — 관심종목을 한 차트에서 비교하고 시험하는 주식 앱"></picture></a>
@@ -26,6 +26,7 @@
 <a href="https://haejigi.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/eastern-heroes-dark-743bf71c.svg"><img src="cards/eastern-heroes-light-02dc4673.svg" width="400" alt="해지기 — 해를 삼킨 밤 — 설화가 사실인 아시아에서 펼치는 턴제 전략 게임"></picture></a>
 <a href="https://haejigi-rivals.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/fight-game-dark-f6f65e2b.svg"><img src="cards/fight-game-light-bd983d70.svg" width="400" alt="해지기: 맞수 — 해지기 영웅 24명으로 겨루는 2D 대전 격투"></picture></a>
 <a href="https://redmoon.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/redmoon-dark-4c0d736b.svg"><img src="cards/redmoon-light-b884c237.svg" width="400" alt="붉은 달, 넋의 노래 — 동양 판타지 칸 전투 전술 RPG"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/cloud-arcade-dark-594cc1d9.svg"><img src="cards/cloud-arcade-light-cd7bd9c9.svg" width="400" alt="구름 위 놀이터 — 비행기에서 둘이 하는 미니게임 모음"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/water2-dark-e96d3589.svg"><img src="cards/water2-light-7f678094.svg" width="400" alt="항해 게임 재구현 — 1990년대 DOS 항해 게임의 역공학과 웹 재구현"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/fishbowl-dark-7bd3dbfd.svg"><img src="cards/fishbowl-light-ab608dee.svg" width="400" alt="금붕어 — 할 일·PR·위키를 한 어항에 모으는 맥 메뉴바 앱"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/image-studio-dark-e4a6069d.svg"><img src="cards/image-studio-light-79c0aa9d.svg" width="400" alt="ImageStudio — 한글 요청으로 그림을 그리게 하는 맥 앱"></picture>
