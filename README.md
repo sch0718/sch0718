@@ -14,7 +14,7 @@
 
 #### 프로젝트
 
-<sub>프로젝트 23개 · 운영 중인 사이트 9개 · 마지막 업데이트 2026.12.20</sub>
+<sub>프로젝트 23개 · 운영 중인 사이트 9개 · 마지막 업데이트 2026.12.22</sub>
 
 <p>
 <a href="https://gazua.sch0718.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/gazua-dark-4430952f.svg"><img src="cards/gazua-light-9e6cc021.svg" width="400" alt="가즈아 — 관심종목을 한 차트에서 비교하고 시험하는 주식 앱"></picture></a>
@@ -37,7 +37,7 @@
 <a href="https://github.com/sch0718/claude-plugins/tree/HEAD/plugins/session-move"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/session-move-dark-3ca373e9.svg"><img src="cards/session-move-light-ed953678.svg" width="400" alt="session-move — Code 탭 세션을 다른 계정·다른 기기로 옮기기"></picture></a>
 <a href="https://github.com/sch0718/claude-plugins/tree/HEAD/plugins/offline-doc-bundle"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/offline-doc-bundle-dark-ad058bfd.svg"><img src="cards/offline-doc-bundle-light-ffd9c2b1.svg" width="400" alt="offline-doc-bundle — 마크다운을 인터넷 없이 열리는 HTML·PDF 묶음으로"></picture></a>
 <a href="https://github.com/sch0718/claude-plugins/tree/HEAD/plugins/architecture-motion"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/architecture-motion-dark-99d42bb5.svg"><img src="cards/architecture-motion-light-d58ab3c0.svg" width="400" alt="architecture-motion — 구성 변화·요청 흐름·장애 전파를 움직이는 그림으로"></picture></a>
-<a href="https://github.com/sch0718/sch0718-toolkit-web"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/sch0718-toolkit-web-dark-7e726238.svg"><img src="cards/sch0718-toolkit-web-light-302945a0.svg" width="400" alt="toolkit-web — 웹 서비스들이 함께 쓰는 TypeScript 패키지 모음"></picture></a>
+<a href="https://github.com/sch0718/sch0718-toolkit-web"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/sch0718-toolkit-web-dark-7bf0f564.svg"><img src="cards/sch0718-toolkit-web-light-fe17adfb.svg" width="400" alt="toolkit-web — 웹 서비스들이 함께 쓰는 TypeScript 패키지 모음"></picture></a>
 <a href="https://github.com/sch0718/sch0718-toolkit-python"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/sch0718-toolkit-python-dark-45ddf79a.svg"><img src="cards/sch0718-toolkit-python-light-97507e5c.svg" width="400" alt="toolkit-python — Python 백엔드가 함께 쓸 패키지 모음"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/smarthome-dark-e534e101.svg"><img src="cards/smarthome-light-11d8e96e.svg" width="400" alt="smarthome — Home Assistant로 묶는 우리 집과 TV 에이전트"></picture>
 </p>
